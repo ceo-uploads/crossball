@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cross Ball — Football Tournaments</title>
+<style>
+html,body{margin:0;min-height:100%;background:#070d19;color:#eaf0ff;font:16px/1.5 system-ui,sans-serif}
+main#view{min-height:100svh;padding-top:66px}
+.initial-loading{min-height:calc(100svh - 66px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;padding:48px clamp(16px,5vw,64px);background:radial-gradient(ellipse at 70% 20%,#123b3455,transparent 55%),linear-gradient(transparent 35%,#060d1bef)}
+.initial-loading h1{max-width:780px;margin:0;font:800 clamp(3rem,9vw,7rem)/.98 system-ui,sans-serif;letter-spacing:-.04em}
+.initial-loading h1 span{color:#ffb020}.initial-loading p{max-width:520px;color:#9aaacc}
+@media(max-width:560px){.initial-loading h1{font-size:clamp(2.6rem,15vw,4rem)}}
+</style>
+<link rel="preconnect" href="%VITE_A_DB_URL%" /><link rel="preconnect" href="%VITE_B_DB_URL%" /><link rel="preconnect" href="%VITE_C_DB_URL%" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+</head>
+<body>
+<header id="top"></header>
+<main id="view"><section class="initial-loading"><h1>Cross<span>Ball</span><br>Night Cup</h1><p>Join football tournaments, get a random club, play your match, and climb the global ranking.</p></section></main>
+<footer id="foot"></footer>
+<div id="toasts"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
